@@ -1,0 +1,5 @@
+docker-none
+http://172.18.0.2:8080/check.txt?run=20261118-222728-docker-none
+Connecting to 172.18.0.2:8080 (172.18.0.2:8080)
+wget: can't connect to remote host (172.18.0.2): Network unreachable
+exit=1

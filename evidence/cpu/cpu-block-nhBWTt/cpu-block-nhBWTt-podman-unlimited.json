@@ -1,0 +1,32 @@
+{
+  "name": "cpu-block-nhBWTt-podman-unlimited",
+  "cpu_max": "max 100000",
+  "clock_ticks_per_second": 100,
+  "before": {
+    "time": 3859.5424461995,
+    "read_s": 0.00037461700003404985,
+    "usage_us": 26965197,
+    "ticks": {
+      "10907": 1334,
+      "10909": 1343
+    },
+    "nr_periods": 0,
+    "nr_throttled": 0
+  },
+  "after": {
+    "time": 3879.598164728,
+    "read_s": 0.00031906799995340407,
+    "usage_us": 66940100,
+    "ticks": {
+      "10907": 3330,
+      "10909": 3345
+    },
+    "nr_periods": 0,
+    "nr_throttled": 0
+  },
+  "elapsed_s": 20.055718528500165,
+  "cgroup_cpu_s": 39.974903,
+  "workers_cpu_s": 39.98,
+  "cgroup_cores": 1.993192263004374,
+  "workers_cores": 1.9934464049835185
+}

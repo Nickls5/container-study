@@ -1,0 +1,16 @@
+memory.max=134217728 memory.swap.max=0
+filled_MiB=8 memory.current=15257600
+filled_MiB=16 memory.current=23638016
+filled_MiB=24 memory.current=32157696
+filled_MiB=32 memory.current=40546304
+filled_MiB=40 memory.current=48955392
+filled_MiB=48 memory.current=57344000
+filled_MiB=56 memory.current=65757184
+filled_MiB=64 memory.current=74166272
+filled_MiB=72 memory.current=82542592
+filled_MiB=80 memory.current=90845184
+filled_MiB=88 memory.current=99463168
+filled_MiB=96 memory.current=107872256
+filled_MiB=104 memory.current=116281344
+filled_MiB=112 memory.current=124690432
+filled_MiB=120 memory.current=133099520

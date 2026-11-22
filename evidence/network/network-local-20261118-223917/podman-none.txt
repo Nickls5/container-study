@@ -1,0 +1,5 @@
+podman-none
+http://10.89.0.2:8080/check.txt?run=20261118-223917-podman-none
+Connecting to 10.89.0.2:8080 (10.89.0.2:8080)
+wget: can't connect to remote host (10.89.0.2): Network unreachable
+exit=1

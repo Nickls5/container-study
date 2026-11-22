@@ -1,0 +1,8 @@
+docker-allowed
+http://172.18.0.2:8080/check.txt?run=20261118-222728-docker-allowed
+Connecting to 172.18.0.2:8080 (172.18.0.2:8080)
+writing to stdout
+network test
+-                    100% |********************************|    13  0:00:00 ETA
+written to stdout
+exit=0

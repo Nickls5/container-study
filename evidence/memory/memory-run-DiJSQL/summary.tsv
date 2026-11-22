@@ -1,0 +1,9 @@
+engine	limit_MiB	repeat	exit	oom	completed
+docker	256	2	0	false	yes
+docker	128	2	137	true	no
+podman	256	2	0	false	yes
+podman	128	2	137	true	no
+docker	256	3	0	false	yes
+docker	128	3	137	true	no
+podman	256	3	0	false	yes
+podman	128	3	137	true	no

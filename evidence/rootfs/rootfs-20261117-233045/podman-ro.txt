@@ -1,0 +1,7 @@
+podman rootfs=ro
+rootfs_write=1
+probe.txt missing
+output_write=0
+sh: can't create /root/probe.txt: Read-only file system
+container_exit=0
+host: result matches

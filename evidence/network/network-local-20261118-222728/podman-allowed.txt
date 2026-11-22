@@ -1,0 +1,8 @@
+podman-allowed
+http://10.89.0.2:8080/check.txt?run=20261118-222728-podman-allowed
+Connecting to 10.89.0.2:8080 (10.89.0.2:8080)
+writing to stdout
+network test
+-                    100% |********************************|    13  0:00:00 ETA
+written to stdout
+exit=0

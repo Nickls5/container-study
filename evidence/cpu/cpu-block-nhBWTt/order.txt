@@ -1,0 +1,6 @@
+podman unlimited
+podman 1
+docker unlimited
+podman 0.5
+docker 1
+docker 0.5

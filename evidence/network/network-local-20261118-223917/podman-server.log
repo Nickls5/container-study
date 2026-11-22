@@ -1,0 +1,7 @@
+Serving HTTP on 0.0.0.0 port 8080 (http://0.0.0.0:8080/) ...
+10.89.0.3 - - [18/Nov/2026 19:27:31] "GET /check.txt?run=20261118-222728-podman-allowed HTTP/1.1" 200 -
+10.89.0.4 - - [18/Nov/2026 19:27:33] "GET /check.txt?run=20261118-222728-podman-control HTTP/1.1" 200 -
+10.89.0.5 - - [18/Nov/2026 19:38:49] "GET /check.txt?run=20261118-223845-podman-allowed HTTP/1.1" 200 -
+10.89.0.6 - - [18/Nov/2026 19:38:51] "GET /check.txt?run=20261118-223845-podman-control HTTP/1.1" 200 -
+10.89.0.7 - - [18/Nov/2026 19:39:20] "GET /check.txt?run=20261118-223917-podman-allowed HTTP/1.1" 200 -
+10.89.0.8 - - [18/Nov/2026 19:39:21] "GET /check.txt?run=20261118-223917-podman-control HTTP/1.1" 200 -

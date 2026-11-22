@@ -1,0 +1,32 @@
+{
+  "name": "cpu-native-1795357818",
+  "cpu_max": "100000 100000",
+  "clock_ticks_per_second": 100,
+  "before": {
+    "time": 4073.4789154095,
+    "read_s": 0.00032075099989015143,
+    "usage_us": 5932511,
+    "ticks": {
+      "3221": 105,
+      "3223": 472
+    },
+    "nr_periods": 60,
+    "nr_throttled": 58
+  },
+  "after": {
+    "time": 4114.8360137855,
+    "read_s": 0.0005462130002342747,
+    "usage_us": 77358391,
+    "ticks": {
+      "3221": 3677,
+      "3223": 4043
+    },
+    "nr_periods": 132,
+    "nr_throttled": 124
+  },
+  "elapsed_s": 41.35709837599961,
+  "cgroup_cpu_s": 71.42588,
+  "workers_cpu_s": 71.43,
+  "cgroup_cores": 1.7270524965419223,
+  "workers_cores": 1.7271521166836097
+}

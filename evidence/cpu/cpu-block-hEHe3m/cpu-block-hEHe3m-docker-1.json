@@ -1,0 +1,32 @@
+{
+  "name": "cpu-block-hEHe3m-docker-1",
+  "cpu_max": "100000 100000",
+  "clock_ticks_per_second": 100,
+  "before": {
+    "time": 4277.881373298,
+    "read_s": 0.0004104820000065956,
+    "usage_us": 9951296,
+    "ticks": {
+      "11696": 489,
+      "11698": 487
+    },
+    "nr_periods": 79,
+    "nr_throttled": 32
+  },
+  "after": {
+    "time": 4299.102009266,
+    "read_s": 0.0003539079998517991,
+    "usage_us": 39648380,
+    "ticks": {
+      "11696": 1974,
+      "11698": 1972
+    },
+    "nr_periods": 291,
+    "nr_throttled": 96
+  },
+  "elapsed_s": 21.22063596800035,
+  "cgroup_cpu_s": 29.697084,
+  "workers_cpu_s": 29.7,
+  "cgroup_cores": 1.3994436380126263,
+  "workers_cores": 1.3995810514249478
+}

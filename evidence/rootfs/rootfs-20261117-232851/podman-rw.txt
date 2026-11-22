@@ -1,0 +1,6 @@
+podman rootfs=rw
+rootfs_write=0
+rootfs test
+output_write=0
+container_exit=0
+host: result matches

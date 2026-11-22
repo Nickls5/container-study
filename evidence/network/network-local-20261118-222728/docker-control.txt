@@ -1,0 +1,8 @@
+docker-control
+http://172.18.0.2:8080/check.txt?run=20261118-222728-docker-control
+Connecting to 172.18.0.2:8080 (172.18.0.2:8080)
+writing to stdout
+-                    100% |********************************|    13  0:00:00 ETA
+written to stdout
+network test
+exit=0

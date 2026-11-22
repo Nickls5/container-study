@@ -1,0 +1,7 @@
+docker rootfs=ro
+sh: can't create /root/probe.txt: Read-only file system
+rootfs_write=1
+probe.txt missing
+output_write=0
+container_exit=0
+host: result matches

@@ -1,0 +1,7 @@
+Serving HTTP on 0.0.0.0 port 8080 (http://0.0.0.0:8080/) ...
+172.18.0.3 - - [18/Nov/2026 19:27:29] "GET /check.txt?run=20261118-222728-docker-allowed HTTP/1.1" 200 -
+172.18.0.3 - - [18/Nov/2026 19:27:30] "GET /check.txt?run=20261118-222728-docker-control HTTP/1.1" 200 -
+172.18.0.3 - - [18/Nov/2026 19:38:46] "GET /check.txt?run=20261118-223845-docker-allowed HTTP/1.1" 200 -
+172.18.0.3 - - [18/Nov/2026 19:38:48] "GET /check.txt?run=20261118-223845-docker-control HTTP/1.1" 200 -
+172.18.0.3 - - [18/Nov/2026 19:39:18] "GET /check.txt?run=20261118-223917-docker-allowed HTTP/1.1" 200 -
+172.18.0.3 - - [18/Nov/2026 19:39:19] "GET /check.txt?run=20261118-223917-docker-control HTTP/1.1" 200 -

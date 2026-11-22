@@ -1,0 +1,14 @@
+podman-ro
+uid=0(root) gid=0(root) groups=0(root)
+test data
+read=0
+write=1
+/tests/files.sh: line 8: can't create /input/edit.txt: Read-only file system
+delete=1
+rm: can't remove '/input/delete.txt': Read-only file system
+output=0
+container_exit=0
+host check:
+original
+delete.txt exists
+result matches
